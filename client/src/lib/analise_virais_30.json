@@ -1,0 +1,347 @@
+{
+  "videos": [
+    {
+      "ranking": 1,
+      "gancho": "3 COISAS QUE O TIKTOK AMA",
+      "curtidas": 46200,
+      "engajamento": 14.2,
+      "por_que_viralizou": "Lista numerada revela segredos do algoritmo. Promessa clara + curiosidade.",
+      "modelo": "3 [COISA] que o TikTok [AÇÃO]\n1. [ITEM 1]\n2. [ITEM 2]\n3. [ITEM 3]",
+      "tipo": "Lista Numerada",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 2,
+      "gancho": "GANCHOS - FRASES - GATILHO MENTAL",
+      "curtidas": 19900,
+      "engajamento": 12.5,
+      "por_que_viralizou": "Templates prontos para copiar. Evergreen + alta taxa de salvamento.",
+      "modelo": "COPIE ESTAS FRASES:\n• [FRASE 1]\n• [FRASE 2]\n• [FRASE 3]",
+      "tipo": "Templates",
+      "categoria": "Ganchos"
+    },
+    {
+      "ranking": 3,
+      "gancho": "DEPOIS DE POSTAR: SAIR OU FICAR?",
+      "curtidas": 13700,
+      "engajamento": 8.9,
+      "por_que_viralizou": "Pergunta direta resolve dúvida comum. Resposta prática e acionável.",
+      "modelo": "PERGUNTA: [DÚVIDA COMUM]?\nRESPOSTA: [SOLUÇÃO PRÁTICA]",
+      "tipo": "Pergunta Direta",
+      "categoria": "Estratégia"
+    },
+    {
+      "ranking": 4,
+      "gancho": "3 COISAS QUE O TIKTOK ODEIA",
+      "curtidas": 8859,
+      "engajamento": 7.2,
+      "por_que_viralizou": "Complementa vídeo anterior. Formato de lista + conteúdo preventivo.",
+      "modelo": "3 [COISA] que o TikTok ODEIA:\n1. [ERRO 1]\n2. [ERRO 2]\n3. [ERRO 3]",
+      "tipo": "Lista Numerada",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 5,
+      "gancho": "ABA SECRETA / O TIKTOK TE FALA",
+      "curtidas": 8275,
+      "engajamento": 9.1,
+      "por_que_viralizou": "Revelação de ferramenta 'secreta'. Prática + remove fricção criativa.",
+      "modelo": "FERRAMENTA SECRETA:\nVá em [CAMINHO] → [AÇÃO] → [RESULTADO]",
+      "tipo": "Revelação de Ferramenta",
+      "categoria": "Ferramentas"
+    },
+    {
+      "ranking": 6,
+      "gancho": "IDEIAS DE VÍDEOS PRA VOCÊ POSTAR",
+      "curtidas": 4332,
+      "engajamento": 5.8,
+      "por_que_viralizou": "Oferece soluções prontas. Remove bloqueio criativo.",
+      "modelo": "IDEIAS PRONTAS:\n1. [IDEIA 1]\n2. [IDEIA 2]\n3. [IDEIA 3]",
+      "tipo": "Templates",
+      "categoria": "Ideias"
+    },
+    {
+      "ranking": 7,
+      "gancho": "NINGUÉM QUER VER SUA ROTINA",
+      "curtidas": 4070,
+      "engajamento": 4.1,
+      "por_que_viralizou": "Afirmação polêmica gera curiosidade. Desmistifica crença comum.",
+      "modelo": "AFIRMAÇÃO POLÊMICA:\n[CRENÇA COMUM] é [VERDADE OPOSTA]",
+      "tipo": "Afirmação Polêmica",
+      "categoria": "Mindset"
+    },
+    {
+      "ranking": 8,
+      "gancho": "COPIE MINHAS FRASES PRA TER MAIS VIS.",
+      "curtidas": 2029,
+      "engajamento": 5.2,
+      "por_que_viralizou": "Permissão para copiar + elemento de 'sinal'. Alta taxa de salvamento.",
+      "modelo": "COPIE E ADAPTE:\n[FRASE 1] → Mude para [CONTEXTO]\n[FRASE 2] → Mude para [CONTEXTO]",
+      "tipo": "Templates + Emocional",
+      "categoria": "Frases"
+    },
+    {
+      "ranking": 9,
+      "gancho": "GANCHOS IMPOSSÍVEIS DE SEREM IGNORADOS",
+      "curtidas": 1941,
+      "engajamento": 7.2,
+      "por_que_viralizou": "Gancho direto e provocador. Promessa clara de resultado.",
+      "modelo": "GANCHO PROVOCADOR:\n[AFIRMAÇÃO FORTE] que [PROMESSA]",
+      "tipo": "Afirmação Provocadora",
+      "categoria": "Ganchos"
+    },
+    {
+      "ranking": 10,
+      "gancho": "3 VÍDEOS POR DIA",
+      "curtidas": 766,
+      "engajamento": 4.2,
+      "por_que_viralizou": "Número específico + elemento pessoal. Foco em constância.",
+      "modelo": "[NÚMERO] [AÇÃO] POR [PERÍODO]\nPorque [JUSTIFICATIVA]",
+      "tipo": "Estratégia Pessoal",
+      "categoria": "Constância"
+    },
+    {
+      "ranking": 11,
+      "gancho": "O QUE FAZER QUANDO NÃO QUER POSTAR",
+      "curtidas": 453,
+      "engajamento": 3.9,
+      "por_que_viralizou": "Pergunta motivacional resolve dilema emocional.",
+      "modelo": "DILEMA: [PROBLEMA]\nSOLUÇÃO: [RESPOSTA MOTIVACIONAL]",
+      "tipo": "Pergunta Motivacional",
+      "categoria": "Motivação"
+    },
+    {
+      "ranking": 12,
+      "gancho": "VISUALIZAÇÕES NÃO IMPORTAM",
+      "curtidas": 77,
+      "engajamento": 3.8,
+      "por_que_viralizou": "Afirmação contra-intuitiva educa sobre métrica real.",
+      "modelo": "MITO: [CRENÇA FALSA]\nVERDADE: [FATO REAL]",
+      "tipo": "Afirmação Contra-Intuitiva",
+      "categoria": "Educação"
+    },
+    {
+      "ranking": 13,
+      "gancho": "COMO AQUECER SUA CONTA",
+      "curtidas": 1201,
+      "engajamento": 6.5,
+      "por_que_viralizou": "Técnica prática para iniciantes. Passo a passo claro.",
+      "modelo": "PASSO 1: [AÇÃO]\nPASSO 2: [AÇÃO]\nPASSO 3: [RESULTADO]",
+      "tipo": "Tutorial",
+      "categoria": "Técnicas"
+    },
+    {
+      "ranking": 14,
+      "gancho": "COMENTÁRIOS: A MÉTRICA IGNORADA",
+      "curtidas": 502,
+      "engajamento": 5.1,
+      "por_que_viralizou": "Revela métrica pouco conhecida. Educacional.",
+      "modelo": "MÉTRICA IGNORADA: [MÉTRICA]\nPor quê: [EXPLICAÇÃO]",
+      "tipo": "Educação",
+      "categoria": "Métricas"
+    },
+    {
+      "ranking": 15,
+      "gancho": "ABA SECRETA DO TIKTOK (PARTE 2)",
+      "curtidas": 1339,
+      "engajamento": 7.8,
+      "por_que_viralizou": "Continuação de sucesso anterior. Fome de mais conteúdo.",
+      "modelo": "PARTE 2 DE [TEMA ANTERIOR]:\n[NOVO INSIGHT]",
+      "tipo": "Série",
+      "categoria": "Ferramentas"
+    },
+    {
+      "ranking": 16,
+      "gancho": "PARE DE FAZER ISSO OU VAI FICAR FLOPADA",
+      "curtidas": 423,
+      "engajamento": 4.8,
+      "por_que_viralizou": "Aviso urgente + medo de fracasso. Motivação negativa.",
+      "modelo": "PARE DE:\n• [ERRO 1]\n• [ERRO 2]\nOU VOCÊ VAI [CONSEQUÊNCIA]",
+      "tipo": "Aviso",
+      "categoria": "Erros"
+    },
+    {
+      "ranking": 17,
+      "gancho": "CURTIDAS NO TIKTOK: O QUE REALMENTE IMPORTA",
+      "curtidas": 602,
+      "engajamento": 5.5,
+      "por_que_viralizou": "Desmistifica métrica importante. Muda perspectiva.",
+      "modelo": "MÉTRICA: [MÉTRICA]\nO QUE REALMENTE IMPORTA: [VERDADE]",
+      "tipo": "Educação",
+      "categoria": "Métricas"
+    },
+    {
+      "ranking": 18,
+      "gancho": "VOCÊ SABIA DISSO? (ALGORITMO TIKTOK)",
+      "curtidas": 424,
+      "engajamento": 4.9,
+      "por_que_viralizou": "Curiosidade + revelação de segredo do algoritmo.",
+      "modelo": "VOCÊ SABIA?\n[FATO DESCONHECIDO] sobre [TEMA]",
+      "tipo": "Curiosidade",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 19,
+      "gancho": "RECOMPENSA ADICIONAL (MONETIZAÇÃO)",
+      "curtidas": 399,
+      "engajamento": 4.6,
+      "por_que_viralizou": "Promessa de ganho financeiro. Motiva ação.",
+      "modelo": "GANHE MAIS:\n[MÉTODO 1] = [GANHO]\n[MÉTODO 2] = [GANHO]",
+      "tipo": "Monetização",
+      "categoria": "Renda"
+    },
+    {
+      "ranking": 20,
+      "gancho": "EFEITO CD: A TÉCNICA SECRETA",
+      "curtidas": 128,
+      "engajamento": 4.2,
+      "por_que_viralizou": "Técnica específica com nome memorável.",
+      "modelo": "TÉCNICA [NOME]:\n1. [PASSO]\n2. [PASSO]\n3. [RESULTADO]",
+      "tipo": "Técnica",
+      "categoria": "Técnicas"
+    },
+    {
+      "ranking": 21,
+      "gancho": "MUDANÇA DE VIDA: COMECE AGORA",
+      "curtidas": 1109,
+      "engajamento": 6.8,
+      "por_que_viralizou": "Promessa de transformação + urgência. Motivacional.",
+      "modelo": "TRANSFORMAÇÃO:\nANTES: [SITUAÇÃO]\nDEPOIS: [RESULTADO]\nCOMO: [PASSO 1, 2, 3]",
+      "tipo": "Transformação",
+      "categoria": "Motivação"
+    },
+    {
+      "ranking": 22,
+      "gancho": "COMO TER MAIS VISUALIZAÇÕES",
+      "curtidas": 785,
+      "engajamento": 5.9,
+      "por_que_viralizou": "Técnica de ângulo + quebra de padrão.",
+      "modelo": "TÉCNICA:\n[ELEMENTO VISUAL] + [AÇÃO] = [RESULTADO]",
+      "tipo": "Técnica",
+      "categoria": "Visualizações"
+    },
+    {
+      "ranking": 23,
+      "gancho": "WATCH TIME: A MÉTRICA MAIS IMPORTANTE",
+      "curtidas": 648,
+      "engajamento": 5.3,
+      "por_que_viralizou": "Revela métrica crítica. Muda estratégia.",
+      "modelo": "FOCO EM [MÉTRICA]:\nPorque [RAZÃO]\nComo [TÁTICA]",
+      "tipo": "Educação",
+      "categoria": "Métricas"
+    },
+    {
+      "ranking": 24,
+      "gancho": "COISAS QUE O TIKTOK ODEIA (PARTE 2)",
+      "curtidas": 3494,
+      "engajamento": 8.1,
+      "por_que_viralizou": "Série popular. Continuação de sucesso.",
+      "modelo": "PARTE 2 - COISAS QUE O TIKTOK ODEIA:\n1. [ERRO]\n2. [ERRO]\n3. [ERRO]",
+      "tipo": "Série",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 25,
+      "gancho": "COISAS QUE O TIKTOK AMA (PARTE 2)",
+      "curtidas": 662,
+      "engajamento": 5.8,
+      "por_que_viralizou": "Continuação de série de sucesso.",
+      "modelo": "PARTE 2 - COISAS QUE O TIKTOK AMA:\n1. [ELEMENTO]\n2. [ELEMENTO]\n3. [ELEMENTO]",
+      "tipo": "Série",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 26,
+      "gancho": "HASHTAGS: QUANTAS USAR?",
+      "curtidas": 540,
+      "engajamento": 4.7,
+      "por_que_viralizou": "Responde dúvida específica. Prático.",
+      "modelo": "PERGUNTA: [DÚVIDA]\nRESPOSTA: [NÚMERO] hashtags\nPOR QUÊ: [EXPLICAÇÃO]",
+      "tipo": "Dúvida Comum",
+      "categoria": "Estratégia"
+    },
+    {
+      "ranking": 27,
+      "gancho": "INTERAÇÃO: O SEGREDO IGNORADO",
+      "curtidas": 890,
+      "engajamento": 6.4,
+      "por_que_viralizou": "Revela tática pouco conhecida. Acionável.",
+      "modelo": "SEGREDO: [TÁTICA]\nCOMO FAZER:\n1. [PASSO]\n2. [PASSO]",
+      "tipo": "Tática",
+      "categoria": "Engajamento"
+    },
+    {
+      "ranking": 28,
+      "gancho": "HORÁRIO IDEAL PARA POSTAR",
+      "curtidas": 756,
+      "engajamento": 5.6,
+      "por_que_viralizou": "Responde pergunta prática. Específico.",
+      "modelo": "HORÁRIO IDEAL: [HORA]\nPOR QUÊ: [RAZÃO]\nALTERNATIVA: [HORA 2]",
+      "tipo": "Dúvida Comum",
+      "categoria": "Estratégia"
+    },
+    {
+      "ranking": 29,
+      "gancho": "NICHO: COMO ESCOLHER O CERTO",
+      "curtidas": 634,
+      "engajamento": 5.2,
+      "por_que_viralizou": "Resolve dilema de iniciantes. Guia prático.",
+      "modelo": "COMO ESCOLHER NICHO:\n1. [CRITÉRIO]\n2. [CRITÉRIO]\n3. [CRITÉRIO]",
+      "tipo": "Guia",
+      "categoria": "Estratégia"
+    },
+    {
+      "ranking": 30,
+      "gancho": "CONSISTÊNCIA: O FATOR NÚMERO 1",
+      "curtidas": 912,
+      "engajamento": 6.9,
+      "por_que_viralizou": "Reforça fator crítico. Motivacional + educacional.",
+      "modelo": "FATOR #1: [ELEMENTO]\nPOR QUÊ: [RAZÃO]\nCOMO: [TÁTICA]",
+      "tipo": "Princípio",
+      "categoria": "Constância"
+    }
+  ],
+  "total": 30,
+  "categorias": [
+    "Algoritmo",
+    "Ganchos",
+    "Estratégia",
+    "Ferramentas",
+    "Ideias",
+    "Mindset",
+    "Frases",
+    "Constância",
+    "Motivação",
+    "Educação",
+    "Técnicas",
+    "Métricas",
+    "Série",
+    "Erros",
+    "Renda",
+    "Visualizações",
+    "Engajamento"
+  ],
+  "tipos_gancho": [
+    "Lista Numerada",
+    "Templates",
+    "Pergunta Direta",
+    "Revelação de Ferramenta",
+    "Afirmação Polêmica",
+    "Afirmação Provocadora",
+    "Estratégia Pessoal",
+    "Pergunta Motivacional",
+    "Afirmação Contra-Intuitiva",
+    "Tutorial",
+    "Educação",
+    "Série",
+    "Aviso",
+    "Curiosidade",
+    "Monetização",
+    "Técnica",
+    "Transformação",
+    "Dúvida Comum",
+    "Tática",
+    "Guia",
+    "Princípio"
+  ]
+}

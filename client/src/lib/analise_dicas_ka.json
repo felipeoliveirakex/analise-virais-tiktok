@@ -1,0 +1,270 @@
+{
+  "videos": [
+    {
+      "ranking": 1,
+      "titulo": "3 Coisas Que O TikTok Ama",
+      "id": "7568552493970377991",
+      "curtidas": 46200,
+      "comentarios": 6768,
+      "salvamentos": 11900,
+      "compartilhamentos": 8686,
+      "engajamento": 14.2,
+      "duracao": "1:02",
+      "tipo_gancho": "Lista Numerada",
+      "gancho": "3 COISAS QUE O TIKTOK AMA",
+      "insights": "Vídeo de MAIOR SUCESSO. Formato de lista, revelação de segredos, altíssima taxa de salvamento.",
+      "eficacia": "MÁXIMA",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 2,
+      "titulo": "Ganchos - Frases - Gatilho Mental",
+      "id": "7520889413845257478",
+      "curtidas": 19900,
+      "comentarios": 1078,
+      "salvamentos": 13700,
+      "compartilhamentos": 3990,
+      "engajamento": 12.5,
+      "duracao": "1:00",
+      "tipo_gancho": "Templates/Frases",
+      "gancho": "GANCHOS - FRASES - GATILHO MENTAL",
+      "insights": "Alta taxa de salvamento. Oferece templates prontos. Conteúdo evergreen.",
+      "eficacia": "ALTA",
+      "categoria": "Templates"
+    },
+    {
+      "ranking": 3,
+      "titulo": "Depois de Postar - Sair ou Ficar?",
+      "id": "7577825751932718354",
+      "curtidas": 13700,
+      "comentarios": 2142,
+      "salvamentos": 3728,
+      "compartilhamentos": 3020,
+      "engajamento": 8.9,
+      "duracao": "1:01",
+      "tipo_gancho": "Pergunta Direta",
+      "gancho": "DEPOIS DE POSTAR: SAIR OU FICAR?",
+      "insights": "Resolve dúvida comum. Pergunta direta. Resposta prática.",
+      "eficacia": "ALTA",
+      "categoria": "Estratégia"
+    },
+    {
+      "ranking": 4,
+      "titulo": "3 Coisas Que O TikTok Odeia",
+      "id": "7568894773214448914",
+      "curtidas": 8859,
+      "comentarios": 1200,
+      "salvamentos": 3500,
+      "compartilhamentos": 1800,
+      "engajamento": 7.2,
+      "duracao": "1:00",
+      "tipo_gancho": "Lista Numerada",
+      "gancho": "3 COISAS QUE O TIKTOK ODEIA",
+      "insights": "Complementa vídeo anterior. Formato de lista. Conteúdo preventivo.",
+      "eficacia": "MÉDIA-ALTA",
+      "categoria": "Algoritmo"
+    },
+    {
+      "ranking": 5,
+      "titulo": "Aba Secreta / O TikTok Te Fala",
+      "id": "7557038064137161996",
+      "curtidas": 8275,
+      "comentarios": 661,
+      "salvamentos": 3601,
+      "compartilhamentos": 1590,
+      "engajamento": 9.1,
+      "duracao": "1:06",
+      "tipo_gancho": "Revelação de Ferramenta",
+      "gancho": "ABA SECRETA / O TIKTOK TE FALA",
+      "insights": "Revelação de ferramenta secreta. Prática e acionável. Alta taxa de salvamento.",
+      "eficacia": "MÉDIA-ALTA",
+      "categoria": "Ferramentas"
+    },
+    {
+      "ranking": 6,
+      "titulo": "Ideias de Vídeos Para Você Postar",
+      "id": "7583041611848846613",
+      "curtidas": 4332,
+      "comentarios": 288,
+      "salvamentos": 2016,
+      "compartilhamentos": 790,
+      "engajamento": 5.8,
+      "duracao": "1:02",
+      "tipo_gancho": "Templates/Ideias",
+      "gancho": "IDEIAS DE VÍDEOS PRA VOCÊ POSTAR",
+      "insights": "Oferece soluções prontas. Remove fricção criativa. Plug-and-play.",
+      "eficacia": "MÉDIA",
+      "categoria": "Templates"
+    },
+    {
+      "ranking": 7,
+      "titulo": "Ninguém Quer Ver Sua Rotina",
+      "id": "7565963619108736263",
+      "curtidas": 4070,
+      "comentarios": 180,
+      "salvamentos": 1237,
+      "compartilhamentos": 435,
+      "engajamento": 4.1,
+      "duracao": "1:04",
+      "tipo_gancho": "Afirmação Polêmica",
+      "gancho": "NINGUÉM QUER VER SUA ROTINA",
+      "insights": "Polêmica gera curiosidade. Desmistifica crença. Gera discussão.",
+      "eficacia": "MÉDIA",
+      "categoria": "Mindset"
+    },
+    {
+      "ranking": 8,
+      "titulo": "Copie Minhas Frases Para Ter Mais Visualizações",
+      "id": "7535232518098881797",
+      "curtidas": 2029,
+      "comentarios": 157,
+      "salvamentos": 1531,
+      "compartilhamentos": 666,
+      "engajamento": 5.2,
+      "duracao": "1:04",
+      "tipo_gancho": "Templates + Emocional",
+      "gancho": "COPIE MINHAS FRASES PRA TER MAIS VIS.",
+      "insights": "Permissão para copiar. Elemento de 'sinal'. Alta taxa de salvamento.",
+      "eficacia": "MÉDIA",
+      "categoria": "Templates"
+    },
+    {
+      "ranking": 9,
+      "titulo": "Ganchos Impossíveis de Serem Ignorados",
+      "id": "7551131284744064262",
+      "curtidas": 1941,
+      "comentarios": 189,
+      "salvamentos": 1318,
+      "compartilhamentos": 547,
+      "engajamento": 7.2,
+      "duracao": "1:04",
+      "tipo_gancho": "Afirmação Provocadora",
+      "gancho": "GANCHOS IMPOSSÍVEIS DE SEREM IGNORADOS",
+      "insights": "Gancho direto e provocador. Promessa clara. Conteúdo educacional.",
+      "eficacia": "MÉDIA",
+      "categoria": "Ganchos"
+    },
+    {
+      "ranking": 10,
+      "titulo": "3 Vídeos Por Dia - Constância",
+      "id": "7558981112266001675",
+      "curtidas": 766,
+      "comentarios": 119,
+      "salvamentos": 221,
+      "compartilhamentos": 168,
+      "engajamento": 4.2,
+      "duracao": "1:02",
+      "tipo_gancho": "Estratégia Pessoal",
+      "gancho": "3 VÍDEOS POR DIA",
+      "insights": "Número específico. Elemento pessoal. Foco em constância/disciplina.",
+      "eficacia": "MÉDIA-BAIXA",
+      "categoria": "Estratégia"
+    },
+    {
+      "ranking": 11,
+      "titulo": "Constância e Disciplina",
+      "id": "7557040879211531532",
+      "curtidas": 453,
+      "comentarios": 71,
+      "salvamentos": 137,
+      "compartilhamentos": 90,
+      "engajamento": 3.9,
+      "duracao": "1:05",
+      "tipo_gancho": "Pergunta Motivacional",
+      "gancho": "O QUE FAZER QUANDO NÃO QUER POSTAR",
+      "insights": "Pergunta que resolve dilema emocional. Elemento motivacional.",
+      "eficacia": "MÉDIA-BAIXA",
+      "categoria": "Motivação"
+    },
+    {
+      "ranking": 12,
+      "titulo": "Visualizações Não Importam",
+      "id": "RECENTE",
+      "curtidas": 77,
+      "comentarios": 13,
+      "salvamentos": 20,
+      "compartilhamentos": 14,
+      "engajamento": 3.8,
+      "duracao": "1:00",
+      "tipo_gancho": "Afirmação Contra-Intuitiva",
+      "gancho": "VISUALIZAÇÕES NÃO IMPORTAM",
+      "insights": "Afirmação contra-intuitiva. Educa sobre métrica real. Muito recente.",
+      "eficacia": "BAIXA",
+      "categoria": "Educação"
+    },
+    {
+      "ranking": 13,
+      "titulo": "Ganchos Impossíveis de Serem Ignorados",
+      "id": "7551131284744064262",
+      "curtidas": 1941,
+      "comentarios": 189,
+      "salvamentos": 1318,
+      "compartilhamentos": 547,
+      "engajamento": 7.2,
+      "duracao": "1:04",
+      "tipo_gancho": "Afirmação Provocadora",
+      "gancho": "GANCHOS IMPOSSÍVEIS DE SEREM IGNORADOS",
+      "insights": "Gancho direto e provocador. Promessa clara. Conteúdo educacional.",
+      "eficacia": "MÉDIA",
+      "categoria": "Ganchos"
+    }
+  ],
+  "estatisticas": {
+    "total_videos": 13,
+    "curtidas_totais": 120502,
+    "curtidas_media": 9269,
+    "salvamentos_totais": 56909,
+    "salvamentos_media": 4378,
+    "engajamento_medio": 8.5,
+    "duracao_media": "1:02"
+  },
+  "padroes": {
+    "lista_numerada": {
+      "curtidas_media": 27500,
+      "eficacia": "MÁXIMA",
+      "exemplos": [
+        "3 Coisas Que O TikTok Ama",
+        "3 Coisas Que O TikTok Odeia"
+      ]
+    },
+    "pergunta_direta": {
+      "curtidas_media": 13700,
+      "eficacia": "ALTA",
+      "exemplos": [
+        "Depois de Postar - Sair ou Ficar?"
+      ]
+    },
+    "revelacao_ferramenta": {
+      "curtidas_media": 8275,
+      "eficacia": "MÉDIA-ALTA",
+      "exemplos": [
+        "Aba Secreta / O TikTok Te Fala"
+      ]
+    },
+    "templates_frases": {
+      "curtidas_media": 3181,
+      "eficacia": "MÉDIA",
+      "exemplos": [
+        "Ganchos - Frases",
+        "Ideias de Vídeos",
+        "Copie Minhas Frases"
+      ]
+    }
+  },
+  "formula_sucesso": {
+    "gancho": "Texto gigante (30-40% tela) - Branco com contorno preto",
+    "estrutura": "Afirmação forte, pergunta ou lista numerada",
+    "promessa": "Clara e específica (visualizações, crescimento, algoritmo)",
+    "conteudo": "Acionável e prático",
+    "publico": "Iniciantes e contas pequenas",
+    "duracao": "1:00 a 1:04 minutos",
+    "hashtags": [
+      "#dicas",
+      "#crescernotiktok",
+      "#contaspequenas"
+    ],
+    "call_to_action": "Implícita (salvar, compartilhar)",
+    "elemento_emocional": "Sinal, destino, curiosidade",
+    "visual": "Talking head direto para câmera"
+  }
+}
